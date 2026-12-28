@@ -507,7 +507,8 @@
         const options = MediaRecorder.isTypeSupported('video/webm;codecs=vp9')
           ? { mimeType: 'video/webm;codecs=vp9' }
           : {};
-        mediaRecorder.ondataavailable = e => {
+       options.videoBitsPerSecond = [8e6, 14e6, 20e6, 40e6][resIndex];
+mediaRecorder = new MediaRecorder(stream, options); mediaRecorder.ondataavailable = e => {
           if (e.data && e.data.size > 0) chunks.push(e.data);
         };
         mediaRecorder.onstop = () => {
