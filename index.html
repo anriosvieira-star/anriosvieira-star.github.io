@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#000000" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>GO PRO Cam</title>
+  <title>CAMaction</title>
   <style>
     * {
       box-sizing: border-box;
@@ -56,7 +56,7 @@
       border: 1px solid rgba(255, 255, 255, 0.25);
     }
 
-    /* Barra superior (HUD estilo GoPro) */
+    /* Barra superior (HUD) */
     .top-bar {
       position: absolute;
       top: 0;
@@ -213,7 +213,7 @@
       align-items: center;
     }
 
-    /* Botão principal estilo GoPro */
+    /* Botão principal */
     .shutter-outer {
       width: 76px;
       height: 76px;
@@ -514,7 +514,7 @@ mediaRecorder = new MediaRecorder(stream, options); mediaRecorder.ondataavailabl
         mediaRecorder.onstop = () => {
           const blob = new Blob(chunks, { type: 'video/webm' });
           const stamp = new Date().toISOString().replace(/[:.]/g, '-');
-          downloadBlob(blob, `goprocam-${stamp}.webm`);
+          downloadBlob(blob, `camaction-${stamp}.webm`);
           showToast('Vídeo salvo');
         };
         mediaRecorder.start();
@@ -552,7 +552,7 @@ mediaRecorder = new MediaRecorder(stream, options); mediaRecorder.ondataavailabl
       ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
       canvas.toBlob(blob => {
         const stamp = new Date().toISOString().replace(/[:.]/g, '-');
-        downloadBlob(blob, `goprocam-${stamp}.jpg`);
+        downloadBlob(blob, `camaction-${stamp}.jpg`);
         showToast('Foto salva');
       }, 'image/jpeg', 0.95);
     }
