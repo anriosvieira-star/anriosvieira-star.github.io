@@ -1,8 +1,9 @@
+
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.anriosvieira_star.twa",
-    "sha256_cert_fingerprints": ["51:AB:E8:30:AA:CF:B7:06:2E:B6:5D:A5:72:DB:77:FD:35:F9:D6:94:71:72:0D:8B:FD:AD:D6:D7:68:FD:53:1C"]
+    "sha256_cert_fingerprints": ["22:21:54:60:AC:1F:1A:F3:5E:4B:0F:CF:20:FD:C8:58:C9:60:1B:47:2A:D5:34:19:31:FD:1E:53:98:05:C2:28"]
   }
 }]
